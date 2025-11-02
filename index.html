@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV - Elvira Dwi</title>
+  <meta name="description" content="Curriculum Vitae online - Elvira Dwi" />
+  <style>
+    :root{
+      --bg:#f7faf9; 
+      --card:#ffffff; 
+      --accent:#8fbf9f; 
+      --muted:#6b6b6b; 
+      --radius:18px; 
+      --shadow:0 6px 20px rgba(0,0,0,0.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:'Poppins',sans-serif;
+      margin:0;
+      color:#222;
+      line-height:1.6;
+      background:
+        url('https://i.imgur.com/GqphcwE.png') repeat,
+        linear-gradient(180deg,#f9fdfc 0%,var(--bg) 100%);
+      background-size:250px,auto;
+    }
+    .container{max-width:1000px;margin:40px auto;padding:20px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;position:relative}
+    header{display:flex;align-items:center;gap:20px;padding:30px;background:linear-gradient(90deg,#8fbf9f,#6fb1de);color:white}
+    .avatar{width:120px;height:120px;border-radius:50%;overflow:hidden;border:4px solid rgba(255,255,255,0.8);flex-shrink:0;transition:transform 0.4s ease;}
+    .avatar:hover{transform:scale(1.05);}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .hero h1{margin:0;font-size:30px;font-weight:700}
+    .hero p{margin:5px 0}
+    .tagline{font-style:italic;color:#f0f0f0;font-size:15px}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:20px;padding:20px}
+    .section{margin-bottom:24px;opacity:0;transform:translateY(20px);transition:all 0.8s ease;}
+    .section.visible{opacity:1;transform:translateY(0);}
+    h2{color:#16424b;font-size:20px;margin-bottom:10px;border-bottom:2px solid #dfece3;display:inline-block;padding-bottom:4px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{
+      background:linear-gradient(90deg,rgba(143,191,159,0.15),rgba(133,182,214,0.12));
+      padding:8px 14px;
+      border-radius:999px;
+      font-size:14px;
+      transition:transform 0.2s,background 0.3s,color 0.3s;
+    }
+    .chip:hover{
+      background:linear-gradient(90deg,#8fbf9f,#6fb1de);
+      color:white;
+      transform:scale(1.05);
+    }
+    .timeline{display:flex;flex-direction:column;gap:15px}
+    .item{
+      background:#f8fbfa;
+      padding:12px 16px;
+      border-radius:12px;
+      border-left:4px solid var(--accent);
+      opacity:0;
+      transform:translateY(15px);
+      transition:all 0.8s ease;
+    }
+    .item.visible{opacity:1;transform:translateY(0);}
+    .item strong{display:block;color:#16424b}
+    .muted{color:var(--muted);font-size:13px}
+    aside{background:#fafafa;border-left:1px solid #e6e6e6;padding:20px;border-top-right-radius:var(--radius);border-bottom-right-radius:var(--radius)}
+    .contact a{color:#16424b;text-decoration:none}
+    .socials a{margin-right:10px;text-decoration:none;color:#6fb1de;font-weight:500;transition:color 0.3s;}
+    .socials a:hover{color:#16424b;}
+    footer{text-align:center;padding:18px;color:var(--muted);font-size:14px;border-top:1px solid #eee;background:#fefefe}
+    footer button{
+      background:#6fb1de;
+      color:white;
+      border:none;
+      padding:10px 20px;
+      border-radius:25px;
+      cursor:pointer;
+      font-weight:500;
+      box-shadow:0 3px 6px rgba(0,0,0,0.1);
+      margin-top:10px;
+      transition:background 0.3s;
+    }
+    footer button:hover{background:#8fbf9f;}
+    @media(max-width:880px){.grid{grid-template-columns:1fr}.avatar{width:90px;height:90px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">
+          <img src="foto.jpg" alt="Foto Elvira Dwi" />
+        </div>
+        <div class="hero">
+          <h1>Elvira Dwi</h1>
+          <p>Mahasiswa Informatika</p>
+          <p class="tagline">“Membangun web yang indah dan fungsional untuk pengalaman pengguna yang lebih baik.”</p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <main>
+          <section class="section">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah mahasiswa jurusan <b>Informatika</b> yang bersemangat dalam mempelajari dunia teknologi dan pengembangan web. Saya memiliki minat besar pada desain antarmuka pengguna (UI) dan pengalaman pengguna (UX). Dalam setiap proyek, saya berusaha menciptakan hasil yang estetis sekaligus efisien. Saya senang bekerja dalam tim, cepat beradaptasi, dan gemar belajar hal-hal baru di dunia digital.</p>
+          </section>
+
+          <section class="section">
+            <h2>Keahlian</h2>
+            <div class="skills">
+              <div class="chip">HTML5</div>
+              <div class="chip">CSS3</div>
+              <div class="chip">JavaScript</div>
+              <div class="chip">Responsive Design</div>
+              <div class="chip">UI/UX Dasar</div>
+              <div class="chip">Git & GitHub</div>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Pengalaman & Proyek</h2>
+            <div class="timeline">
+              <div class="item"><strong>Website Portofolio Pribadi</strong><span class="muted">2025</span><p>Mendesain dan mengembangkan website portofolio pribadi dengan HTML, CSS, dan JavaScript.</p></div>
+              <div class="item"><strong>Aplikasi Tugas Kampus</strong><span class="muted">2024</span><p>Membuat aplikasi sederhana untuk mengelola data mahasiswa dengan JavaScript dan localStorage.</p></div>
+              <div class="item"><strong>Asisten Praktikum Pemrograman Web</strong><span class="muted">2023</span><p>Membimbing mahasiswa lain dalam memahami dasar HTML, CSS, dan JavaScript.</p></div>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Pendidikan</h2>
+            <div class="item visible">
+              <strong>S1 - Informatika</strong>
+              <div class="muted">Universitas Muhammadiyah Malang</div>
+              <div>Fokus pada pengembangan aplikasi web, basis data, dan interaksi manusia-komputer.</div>
+            </div>
+          </section>
+        </main>
+
+        <aside>
+          <div class="section">
+            <h2>Kontak</h2>
+            <div class="contact">
+              <div>Email: <a href="mailto:elviradwi11@example.com">elviradwi11@example.com</a></div>
+              <div>Telepon: +62 812-3456-7890</div>
+              <div>Kota: Malang, Jawa Timur</div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>Sosial Media</h2>
+            <div class="socials">
+              <a href="https://linkedin.com">LinkedIn</a>
+              <a href="https://github.com">GitHub</a>
+              <a href="https://instagram.com">Instagram</a>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>Bahasa</h2>
+            <p>Bahasa Indonesia (Aktif)<br>Bahasa Inggris (Menengah)</p>
+          </div>
+
+          <div class="section">
+            <h2>Hobi</h2>
+            <p>Desain grafis, menulis blog teknologi, fotografi, dan membaca buku motivasi.</p>
+          </div>
+        </aside>
+      </div>
+
+      <footer>
+        Dibuat oleh <b>Elvira Dwi</b> — dengan HTML • CSS • JavaScript | © 2025 All Rights Reserved.
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, {threshold: 0.1});
+
+    document.querySelectorAll('.section, .item').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
